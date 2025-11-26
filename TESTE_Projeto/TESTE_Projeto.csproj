@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Interop.SAPbobsCOM">
+      <HintPath>C:\Users\Cassius\Documents\GitHub\LA-ReformaTributaria\LA--ReformaTributaria\LA--ReformaTributaria\obj\Debug\Interop.SAPbobsCOM.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.SAPbouiCOM">
+      <HintPath>C:\Users\Cassius\Documents\GitHub\LA-ReformaTributaria\LA--ReformaTributaria\LA--ReformaTributaria\obj\Debug\Interop.SAPbouiCOM.dll</HintPath>
+    </Reference>
+    <Reference Include="LAB1">
+      <HintPath>C:\Users\Cassius\Documents\GitHub\LAB1-DLL\DLL Compilada\10.x 64\LAB1.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
